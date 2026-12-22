@@ -1,0 +1,8 @@
+# Ignore output files and directories
+*.out
+output/
+*.exe
+*.o
+*.obj
+# Ignore temporary files
+*.tmp
